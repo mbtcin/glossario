@@ -5,38 +5,6 @@
     <lastmod>2022-11-05</lastmod>
   </url>
   <url>
-    <loc>https://glossario.bitcoinitalianetwork.com/shor.html</loc>
-    <lastmod>2026-04-03</lastmod>
-  </url>
-  <url>
-    <loc>https://glossario.bitcoinitalianetwork.com/q-day.html</loc>
-    <lastmod>2026-04-03</lastmod>
-  </url>
-  <url>
-    <loc>https://glossario.bitcoinitalianetwork.com/crqc.html</loc>
-    <lastmod>2026-04-03</lastmod>
-  </url>
-  <url>
-    <loc>https://glossario.bitcoinitalianetwork.com/policy-rules.html</loc>
-    <lastmod>2025-05-02</lastmod>
-  </url>
-  <url>
-    <loc>https://glossario.bitcoinitalianetwork.com/consensus-rules.html</loc>
-    <lastmod>2025-05-02</lastmod>
-  </url>
-  <url>
-    <loc>https://glossario.bitcoinitalianetwork.com/job-declarator.html</loc>
-    <lastmod>2025-03-19</lastmod>
-  </url>
-  <url>
-    <loc>https://glossario.bitcoinitalianetwork.com/der.html</loc>
-    <lastmod>2025-02-13</lastmod>
-  </url>
-  <url>
-    <loc>https://glossario.bitcoinitalianetwork.com/vout.html</loc>
-    <lastmod>2025-02-08</lastmod>
-  </url>
-  <url>
     <loc>https://glossario.bitcoinitalianetwork.com/2fa.html</loc>
     <lastmod>2021-12-30</lastmod>
   </url>
@@ -341,10 +309,6 @@
     <lastmod>2021-12-17</lastmod>
   </url>
   <url>
-    <loc>https://glossario.bitcoinitalianetwork.com/bip-34-block-height-in-coinbase.html</loc>
-    <lastmod>2025-02-20</lastmod>
-  </url>
-  <url>
     <loc>https://glossario.bitcoinitalianetwork.com/bip-322-generic-signed-message-format.html</loc>
     <lastmod>2023-04-16</lastmod>
   </url>
@@ -355,6 +319,10 @@
   <url>
     <loc>https://glossario.bitcoinitalianetwork.com/bip-325-signet.html</loc>
     <lastmod>2022-05-26</lastmod>
+  </url>
+  <url>
+    <loc>https://glossario.bitcoinitalianetwork.com/bip-34-block-height-in-coinbase.html</loc>
+    <lastmod>2025-02-20</lastmod>
   </url>
   <url>
     <loc>https://glossario.bitcoinitalianetwork.com/bip-340-schnorr-signatures.html</loc>
@@ -777,6 +745,10 @@
     <lastmod>2022-08-26</lastmod>
   </url>
   <url>
+    <loc>https://glossario.bitcoinitalianetwork.com/consensus-rules.html</loc>
+    <lastmod>2025-05-02</lastmod>
+  </url>
+  <url>
     <loc>https://glossario.bitcoinitalianetwork.com/consolidation.html</loc>
     <lastmod>2024-05-03</lastmod>
   </url>
@@ -815,6 +787,10 @@
   <url>
     <loc>https://glossario.bitcoinitalianetwork.com/crittografia.html</loc>
     <lastmod>2021-10-21</lastmod>
+  </url>
+  <url>
+    <loc>https://glossario.bitcoinitalianetwork.com/crqc.html</loc>
+    <lastmod>2026-04-03</lastmod>
   </url>
   <url>
     <loc>https://glossario.bitcoinitalianetwork.com/crypto.html</loc>
@@ -935,6 +911,10 @@
   <url>
     <loc>https://glossario.bitcoinitalianetwork.com/delisting.html</loc>
     <lastmod>2022-07-05</lastmod>
+  </url>
+  <url>
+    <loc>https://glossario.bitcoinitalianetwork.com/der.html</loc>
+    <lastmod>2025-02-13</lastmod>
   </url>
   <url>
     <loc>https://glossario.bitcoinitalianetwork.com/derivation-path.html</loc>
@@ -1121,12 +1101,12 @@
     <lastmod>2025-02-28</lastmod>
   </url>
   <url>
-    <loc>https://glossario.bitcoinitalianetwork.com/ephemeral-key.html</loc>
-    <lastmod>2022-08-27</lastmod>
-  </url>
-  <url>
     <loc>https://glossario.bitcoinitalianetwork.com/ephemeral-dust.html</loc>
     <lastmod>2025-04-18</lastmod>
+  </url>
+  <url>
+    <loc>https://glossario.bitcoinitalianetwork.com/ephemeral-key.html</loc>
+    <lastmod>2022-08-27</lastmod>
   </url>
   <url>
     <loc>https://glossario.bitcoinitalianetwork.com/epoch.html</loc>
@@ -1162,7 +1142,7 @@
   </url>
   <url>
     <loc>https://glossario.bitcoinitalianetwork.com/escrow.html</loc>
-    <lastmod>2021-10-21</lastmod>
+    <lastmod>2026-06-22</lastmod>
   </url>
   <url>
     <loc>https://glossario.bitcoinitalianetwork.com/esma.html</loc>
@@ -1599,6 +1579,10 @@
   <url>
     <loc>https://glossario.bitcoinitalianetwork.com/jit-routing.html</loc>
     <lastmod>2023-03-30</lastmod>
+  </url>
+  <url>
+    <loc>https://glossario.bitcoinitalianetwork.com/job-declarator.html</loc>
+    <lastmod>2025-03-19</lastmod>
   </url>
   <url>
     <loc>https://glossario.bitcoinitalianetwork.com/jomo.html</loc>
@@ -2257,6 +2241,10 @@
     <lastmod>2022-11-18</lastmod>
   </url>
   <url>
+    <loc>https://glossario.bitcoinitalianetwork.com/policy-rules.html</loc>
+    <lastmod>2025-05-02</lastmod>
+  </url>
+  <url>
     <loc>https://glossario.bitcoinitalianetwork.com/ponzi.html</loc>
     <lastmod>2021-10-21</lastmod>
   </url>
@@ -2359,6 +2347,10 @@
   <url>
     <loc>https://glossario.bitcoinitalianetwork.com/pump-dump.html</loc>
     <lastmod>2021-10-21</lastmod>
+  </url>
+  <url>
+    <loc>https://glossario.bitcoinitalianetwork.com/q-day.html</loc>
+    <lastmod>2026-04-03</lastmod>
   </url>
   <url>
     <loc>https://glossario.bitcoinitalianetwork.com/qe.html</loc>
@@ -2637,6 +2629,10 @@
     <lastmod>2021-10-21</lastmod>
   </url>
   <url>
+    <loc>https://glossario.bitcoinitalianetwork.com/shor.html</loc>
+    <lastmod>2026-04-03</lastmod>
+  </url>
+  <url>
     <loc>https://glossario.bitcoinitalianetwork.com/short.html</loc>
     <lastmod>2022-09-13</lastmod>
   </url>
@@ -2786,7 +2782,7 @@
   </url>
   <url>
     <loc>https://glossario.bitcoinitalianetwork.com/swap.html</loc>
-    <lastmod>2022-05-07</lastmod>
+    <lastmod>2026-05-08</lastmod>
   </url>
   <url>
     <loc>https://glossario.bitcoinitalianetwork.com/sweep.html</loc>
@@ -3055,6 +3051,10 @@
   <url>
     <loc>https://glossario.bitcoinitalianetwork.com/voting-power.html</loc>
     <lastmod>2021-10-21</lastmod>
+  </url>
+  <url>
+    <loc>https://glossario.bitcoinitalianetwork.com/vout.html</loc>
+    <lastmod>2025-02-08</lastmod>
   </url>
   <url>
     <loc>https://glossario.bitcoinitalianetwork.com/vsize.html</loc>
