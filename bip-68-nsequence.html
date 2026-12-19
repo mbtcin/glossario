@@ -4,7 +4,7 @@
 <p><strong>BIP 68</strong> (Relative lock-time using consensus-enforced sequence numbers) è una <a href="soft-fork.html">soft fork</a> attivata a luglio 2016 (blocco <a href="https://mempool.space/it/block/000000000000000004a1b34462cb8aeebd5799177f7a29cf28f2d1961716b5b5">419.328</a>) che ridefinisce il significato del campo nSequence delle transazioni Bitcoin, introducendo i <strong>relative <a href="timelocklocktime.html">timelock</a></strong> (blocco temporale relativo).</p>
 <h3>Cos’è nSequence</h3>
 <p><code>nSequence</code> è un campo di 32 bit presente in <strong>ogni input</strong> di una transazione. Originariamente pensato per un meccanismo di sostituzione parziale delle transazioni (mai pienamente implementato), è stato riproposto da BIP 68 per imporre vincoli temporali relativi.</p>
-<p>Quando il bit più significativo (bit 31) <strong>non</strong> è impostato e la transazione ha <code>nVersion ≥ 2</code>, il valore di <code>nSequence</code> viene interpretato come un <strong>relative locktime</strong>:
+<p>Quando il bit più significativo (bit 31) <strong>non</strong> è impostato e la transazione ha <code>nVersion &gt;= 2</code>, il valore di <code>nSequence</code> viene interpretato come un <strong>relative locktime</strong>:
 - Può essere misurato in <strong>numero di blocchi</strong> oppure in <strong>unità di 512 secondi</strong> (circa 388 giorni di massimo).
 - Indica quanto tempo (o quanti blocchi) deve essere trascorso <strong>dalla conferma dell’<a href="utxo.html">UTXO</a> speso</strong> prima che quell’input possa essere utilizzato in una transazione valida.</p>
 <p>In pratica: la transazione non può essere inclusa in un blocco finché ogni input con relative locktime non ha raggiunto l’età richiesta.</p>
