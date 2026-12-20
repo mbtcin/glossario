@@ -1,0 +1,77 @@
+<!doctype html>
+<html><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Spark  - Glossario Bitcoin</title><link href="https://unpkg.com/tailwindcss@^2/dist/tailwind.min.css" rel="stylesheet"/><link href="bootstrap-5.2.0-dist/css/bootstrap.min.css" rel="stylesheet"/><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/4.1.5/css/flag-icons.min.css" integrity="sha512-UwbBNAFoECXUPeDhlKR3zzWU3j8ddKIQQsDOsKhXQGdiB5i3IHEXr9kXx82+gaHigbNKbTDp3VY/G6gZqva6ZQ==" crossorigin="anonymous" referrerpolicy="no-referrer"/></head><body><div><header style="background: #ff9300;"><header class="p-4 bg-white flex flex-col lg:flex-row justify-between items-center"><div><a href="https://bitcoinitalianetwork.com/" class="text-lg"><span class="font-bold text-black"><span class="bg-green-500">&nbsp;₿itcoin</span><span>Italia</span><span class="bg-red-500 text-white">Network&nbsp;</span></span></a></div></header></header><div class="container"><nav><ol class="breadcrumb"><li class="breadcrumb-item"><a href="https://bitcoinitalianetwork.com/">Home</a></li><li class="breadcrumb-item"><a href="https://glossario.bitcoinitalianetwork.com/">Glossario</a></li><li class="breadcrumb-item"><a href="livello_base.html">base</a></li><li class="breadcrumb-item"><a href="base_tecnologia.html">tecnologia</a></li></ol></nav></div><main><div class="container"><div class="card"><div class="card-body"><h5 class="card-body"><div><p><span class="flag-icon flag-icon-gb"></span><span> </span>Spark</p><div></div></div></h5><p class="card-text"><div><p><span class="text-secondary">Difficoltà: </span><a href="livello_base.html" class="badge bg-primary">base</a></p><p><span class="text-secondary">Argomento: </span><span class="badge rounded-pill bg-success">tecnologia</span></p><hr/><p class="fw-bold">DEFINIZIONE</p><section><p class="fs-5"><p>Spark è un protocollo Bitcoin <a href="layer-2.html">Layer 2</a> basato su <a href="statechain.html">statechain</a> avanzate che consente trasferimenti istantanei e a costo quasi zero di Bitcoin e asset nativi (tra cui <a href="stablecoin.html">stablecoin</a>), con interoperabilità nativa con il <a href="lightning-network.html">Lightning Network</a>, senza necessità di gestire <a href="lightning-channel.html">canali</a> o <a href="full-node.html">nodi</a>.</p>
+<p>Sviluppato da <a href="https://www.lightspark.com/">Lightspark</a>, Spark estende il concetto originale di statechain (proposto da Ruben Somsen) introducendo un’architettura a “foglie” (<em>leaves</em>) e firme a soglia <a href="frost.html">FROST</a>. Questo permette trasferimenti di importi arbitrari e distribuisce la co-firma tra più operatori indipendenti.</p>
+<h3>Come funziona</h3>
+<p>A differenza del Lightning Network tradizionale, che blocca i fondi in canali di pagamento bidirezionali, Spark utilizza un sistema di statechain con rotazione delle chiavi <a href="off-chain.html">off-chain</a>:</p>
+<ul>
+<li><strong>Deposito e ancoraggio</strong>: I Bitcoin vengono depositati in un <a href="utxo.html">UTXO</a> on-chain controllato da una chiave combinata (utente + operatori). Prima del deposito vengono create transazioni di uscita pre-firmate (<em>pre-signed exit transactions</em>) con timelock relativi.</li>
+<li><strong>Trasferimento delle chiavi</strong>: I trasferimenti successivi avvengono istantaneamente tramite rotazione delle quote di chiave crittografica. Gli operatori (attualmente un set distribuito che include Lightspark, <a href="https://docs.spark.money/integrations/flashnet">Flashnet</a> e altri) co-firmano e cancellano le quote precedenti. L’UTXO on-chain non si muove.</li>
+<li><strong>Architettura a foglie (<em>leaves</em>)</strong>: Un singolo UTXO radice viene suddiviso off-chain in foglie (vUTXO), consentendo pagamenti parziali, split e merge senza transazioni on-chain.</li>
+<li><strong>Interoperabilità con Lightning</strong>: Attraverso gli Spark Service Providers (SSP) è possibile pagare qualsiasi <a href="lightning-invoice.html">invoice Lightning</a> e ricevere pagamenti Lightning tramite <a href="atomic-swap.html">atomic swap</a>. È supportata anche la ricezione offline.</li>
+<li><strong>Token e stablecoin</strong>: Tramite lo standard <strong>BTKN</strong> (Bitcoin Token) è possibile emettere e trasferire asset nativi (es. USDB) direttamente sull’infrastruttura Spark, senza <a href="bridge.html">bridge</a> esterni.</li>
+</ul>
+<h3>Spark vs Lightning Network</h3>
+<table>
+<thead>
+<tr>
+<th>Caratteristica</th>
+<th>Lightning Network</th>
+<th>Spark</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Architettura</td>
+<td>Canali di pagamento con routing multi-hop</td>
+<td>Statechain con rotazione chiavi e foglie</td>
+</tr>
+<tr>
+<td>Gestione canali</td>
+<td>Necessaria</td>
+<td>Assente</td>
+</tr>
+<tr>
+<td>Liquidità in entrata</td>
+<td>Richiesta</td>
+<td>Non richiesta</td>
+</tr>
+<tr>
+<td>Ricezione offline</td>
+<td>Non supportata nativamente</td>
+<td>Supportata tramite SSP</td>
+</tr>
+<tr>
+<td>Modello di fiducia</td>
+<td>Totalmente trustless (penalità on-chain)</td>
+<td>1-su-n (basta un operatore onesto per la cancellazione delle chiavi)</td>
+</tr>
+<tr>
+<td>Costi di trasferimento</td>
+<td>Commissioni di routing</td>
+<td>Gratuiti internamente; fee on-chain solo per depositi/prelievi</td>
+</tr>
+<tr>
+<td>Visibilità transazioni</td>
+<td>Routing nodes vedono gli hop adiacenti</td>
+<td>Gli operatori vedono metadata dei trasferimenti</td>
+</tr>
+</tbody>
+</table>
+<h3>Sicurezza, privacy e compromessi</h3>
+<p>Spark mantiene la self-custody: l’utente conserva le proprie chiavi e dispone di un meccanismo di <a href="unilateral-exit.html">unilateral exit</a>, uscita unilaterale. In caso di mancanza di collaborazione degli operatori è possibile trasmettere le transazioni pre-firmate sulla blockchain Bitcoin, attendere i <a href="timelocklocktime.html">timelock</a> relativi e recuperare i fondi (operazione che può richiedere più transazioni on-chain, commissioni e tempi dell’ordine di giorni/settimane).</p>
+<p><strong>Modello di fiducia</strong>: Gli operatori non possono spendere i fondi da soli (serve sempre la firma dell’utente). Tuttavia, la sicurezza dei trasferimenti si basa sul fatto che almeno un operatore cancelli correttamente le quote di chiave precedenti (modello 1-of-n). Questa cancellazione non è dimostrabile crittograficamente in modo assoluto.</p>
+<p><strong>Privacy</strong>: Gli operatori, co-firmando ogni trasferimento, hanno visibilità su mittente, destinatario, importo e timestamp. Esiste una modalità privacy opzionale che limita le query pubbliche, ma non elimina la visibilità degli operatori. Storicamente questo aspetto è stato criticato perché riduce le proprietà di privacy rispetto al routing onion di Lightning e rende i metadata più facilmente accessibili (anche a fini di compliance).</p>
+<p><strong>Trasparenza operativa</strong>: L’architettura interna a alberi e foglie non è sempre di facile comprensione per l’utente finale. <a href="https://news.21milioni.com/segnalazioni-di-fondi-scomparsi-su-wallet-of-satoshi-caos-ri.html">Eventi recenti (dicembre 2026)</a> hanno evidenziato questo limite: durante una manutenzione su alcuni “older trees” della rete, alcuni utenti del wallet Wallet of Satoshi hanno mostrato movimenti apparenti di fondi (refresh delle leaves visualizzati come trasferimenti in entrata), generando confusione e segnalazioni di saldi “scomparsi”. Il gestore del wallet hanno comunicato che non si erano verificati spostamenti reali di fondi, ma l’episodio ha sottolineato la scarsa trasparenza percepita e la dipendenza dagli operatori sia per il funzionamento fluido sia per le spiegazioni agli utenti.</p>
+<h3>Ecosistema e wallet</h3>
+<p>Diversi wallet Bitcoin integrano Spark per offrire esperienze di pagamento semplificate:</p>
+<ul>
+<li><a href="https://bitcoinitalianetwork.com/w/31">Wallet of Satoshi</a> (modalità self-custodial)</li>
+<li>Blitz Wallet</li>
+<li><a href="https://bitcoinitalianetwork.com/w/8">Blink</a></li>
+<li>Cake Wallet (Lightning via Breez SDK)</li>
+<li>Primal, Glow (Breez), Xverse, Bringin e altri</li>
+</ul>
+<p>Spark fornisce SDK open-source (tra cui quelli di Lightspark e Breez) per facilitare l’integrazione.</p>
+<p>In sintesi, Spark offre un’esperienza utente molto più semplice rispetto al Lightning tradizionale (niente canali, ricezione offline, supporto nativo a stablecoin), a costo di un modello di fiducia 1-of-n sugli operatori e di una minore trasparenza operativa e privacy rispetto a soluzioni puramente trustless.</p></p></section><div><ul class="list-group  list-group-flush"><li class="list-group-item fw-bold">Link utili:</li><li class="list-group-item"><a href="https://www.spark.money/">Il sito Spark  (in inglese)</a></li></ul></div><div class="row p-4 fw-light"><ul class="list-group"><li class="list-group-item list-group-item-primary">Vedi anche</li><li class="list-group-item list-group-item-action"><a href="lightning-network.html">Lightning Network</a></li><li class="list-group-item list-group-item-action"><a href="statechain.html">statechain</a></li></ul></div><hr/><p class="text-end fw-lighter"><span class="text-secondary">aggiornato il </span>2026-12-20</p></div></p></div></div></div></main><div class="container-fluid text-white bg-dark"><div class="container"><footer class="py-5"><div class="row"><div>Scarica il glossario: 
+<a href="glossario.pdf" class="text-white">pdf</a> 
+<a href="glossario.epub" class="text-white">epub</a></div></div><div class="d-flex justify-content-between py-4 my-4 border-top"><a href="https://BitcoinItaliaNetwork.com" style="color: white;">Bitcoin Italia Network</a><a href="https://nostree.me/npub14yzptn3vkf4ravfl9dhu49pzqpsap3m5emze2e6v4tuyceht72eqkhzldt" style="color: white;">21 Milioni di chiacchiere</a><ul class="list-unstyled d-flex"><li class="ms-3"><a href="https://t.me/+iCd-GTx2Sx04Mzk0" class="text-white"><i class="bi bi-telegram"></i></a></li><li class="ms-3"><a href="https://twitter.com/21MdiC_BTC" class="text-white"><i class="bi bi-twitter-x"></i></a></li><li class="ms-3"><a href="https://www.facebook.com/groups/1479005739604711" class="text-white"><i class="bi bi-facebook"></i></a></li><li class="ms-3"><a href="https://nostr.com/npub14yzptn3vkf4ravfl9dhu49pzqpsap3m5emze2e6v4tuyceht72eqkhzldt" class="text-white"><i class="bi bi-clipboard2-check"></i></a></li><li class="ms-3"><a href="https://www.threads.net/@21mdic.btc" class="text-white"><i class="bi bi-threads"></i></a></li></ul></div></footer></div></div></div><script src="bootstrap-5.2.0-dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script></body></html>
